@@ -1,0 +1,11 @@
+{
+  "name": "netflix-tv-browse",
+  "appName": "Netflix Browse",
+  "version": "0.6.0",
+  "description": "Browse Netflix in the website layout with your remote. Titles play in the Netflix app.",
+  "packageType": "mods",
+  "websiteURL": "https://www.netflix.com/browse",
+  "main": "netflix-tv.js",
+  "serviceFile": "service.js",
+  "keys": ["MediaPlayPause", "ColorF2Yellow", "ColorF3Blue"]
+}
